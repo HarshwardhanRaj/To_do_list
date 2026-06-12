@@ -1,18 +1,66 @@
-## Getting Started
+# Console To-Do List
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+A simple console-based To-Do List application written in Java.
 
-## Folder Structure
+## Features
 
-The workspace contains two folders by default, where:
+* Add new tasks
+* View all tasks
+* Delete completed or unwanted tasks
+* Store tasks in a file for persistence
+* Load saved tasks when the program starts
+* Menu-driven console interface
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Technologies Used
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+* Java
+* File I/O
+* Object-Oriented Programming (OOP)
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## Project Structure
 
-## Dependency Management
+Console/
+├── src/
+│   ├── Main.java
+│   ├── Task.java
+│   ├── TaskManager.java
+│   └── FileHandler.java
+├── bin/
+└── README.md
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## How to Run
+
+1. Clone the repository.
+
+2. Navigate to the Console project directory.
+
+3. Compile the source files:
+
+   javac -d bin src/*.java
+
+4. Run the application:
+
+   java -cp bin Main
+
+## Learning Objectives
+
+This project was created to practice:
+
+* Java fundamentals
+* Classes and objects
+* Collections
+* File handling
+* Exception handling
+* Modular program design
+
+## Future Improvements
+
+* Task priorities
+* Due dates
+* Search functionality
+* Task categories
+* Graphical User Interface (GUI) version
+
+## Author
+
+Harsh Raj
